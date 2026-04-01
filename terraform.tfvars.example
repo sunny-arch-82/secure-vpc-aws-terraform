@@ -1,0 +1,5 @@
+aws_region      = "give_ypur_desired_region"
+project_name    = "your_project_name"
+instance_type   = "give_instance_type"
+public_key_path = "/home/your-username/.ssh/your-public-key.pub"
+my_ip           = "YOUR_PUBLIC_IP/32"
